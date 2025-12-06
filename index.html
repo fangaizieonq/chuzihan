@@ -1,0 +1,1570 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>储紫涵 | 简历</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📄</text></svg>">
+    <script>
+        // 防止邮箱被爬取
+        window.addEventListener('DOMContentLoaded', function() {
+            const emailElement = document.getElementById('email-text');
+            if (emailElement) {
+                const emailParts = ['fangaizieonq', '@', 'qq.com'];
+                emailElement.textContent = emailParts.join('');
+                emailElement.href = 'mailto:' + emailParts.join('');
+            }
+        });
+    </script>
+    <style>
+        :root {
+            --primary-color: #4361ee;
+            --primary-dark: #3a56d4;
+            --secondary-color: #7209b7;
+            --accent-color: #f72585;
+            --text-primary: #1a1a2e;
+            --text-secondary: #4a5568;
+            --bg-primary: #ffffff;
+            --bg-secondary: #f8f9fa;
+            --bg-card: #ffffff;
+            --border-color: #e2e8f0;
+            --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.1);
+            --radius-sm: 6px;
+            --radius-md: 10px;
+            --radius-lg: 16px;
+            --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+            --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+        }
+
+        .dark-mode {
+            --primary-color: #5d7af5;
+            --primary-dark: #4b6cf0;
+            --secondary-color: #9d4edd;
+            --accent-color: #ff5c8d;
+            --text-primary: #f1f5f9;
+            --text-secondary: #cbd5e1;
+            --bg-primary: #0f172a;
+            --bg-secondary: #1e293b;
+            --bg-card: #1e293b;
+            --border-color: #334155;
+            --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.2);
+            --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.25);
+            --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.35);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--text-primary);
+            background-color: var(--bg-primary);
+            transition: var(--transition);
+            overflow-x: hidden;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        a:hover {
+            color: var(--accent-color);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 2.5rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+            border-radius: 2px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 24px;
+            border-radius: var(--radius-md);
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary-color);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* 导航栏 */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(var(--bg-primary-rgb), 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 20px;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary-color);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            font-weight: 600;
+            color: var(--text-primary);
+            position: relative;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent-color);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .header-controls {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .theme-toggle {
+            background: none;
+            border: none;
+            font-size: 1.4rem;
+            cursor: pointer;
+            color: var(--text-primary);
+            transition: var(--transition);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .theme-toggle:hover {
+            background-color: var(--bg-secondary);
+        }
+
+        .print-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: var(--bg-secondary);
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: var(--text-primary);
+            transition: var(--transition);
+        }
+
+        .print-btn:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--text-primary);
+        }
+
+        /* Hero区域 */
+        .hero {
+            padding-top: 140px;
+            padding-bottom: 80px;
+            background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 70%;
+            height: 150%;
+            background: radial-gradient(circle, rgba(67, 97, 238, 0.1) 0%, rgba(67, 97, 238, 0) 70%);
+            z-index: 0;
+        }
+
+        .hero-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-content h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero-content .subtitle {
+            font-size: 1.4rem;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            margin-bottom: 2.5rem;
+            max-width: 90%;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .hero-image {
+            position: relative;
+        }
+
+        .profile-image {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            transition: var(--transition);
+            margin: 0 auto;
+            display: block;
+            background-color: var(--bg-secondary);
+            aspect-ratio: 1;
+            object-fit: cover;
+        }
+
+        .profile-image:hover {
+            transform: translateY(-10px);
+        }
+
+        /* 技能徽章 */
+        .skills-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            margin-top: 2rem;
+        }
+
+        .skill-badge {
+            padding: 8px 16px;
+            background-color: var(--bg-secondary);
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            transition: var(--transition);
+            border: 1px solid var(--border-color);
+        }
+
+        .skill-badge:hover {
+            background-color: var(--primary-color);
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        /* 亮点成果 */
+        .highlights {
+            background-color: var(--bg-secondary);
+        }
+
+        .highlight-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .highlight-card {
+            background-color: var(--bg-card);
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            border: 1px solid var(--border-color);
+        }
+
+        .highlight-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .highlight-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .highlight-number {
+            font-size: 2.8rem;
+            font-weight: 800;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight-text {
+            color: var(--text-secondary);
+            font-size: 1rem;
+        }
+
+        /* 标签页 */
+        .tabs-container {
+            margin-top: 2rem;
+        }
+
+        .tabs-header {
+            display: flex;
+            border-bottom: 2px solid var(--border-color);
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            padding: 1rem 2rem;
+            background: none;
+            border: none;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .tab-btn.active {
+            color: var(--primary-color);
+        }
+
+        .tab-btn.active::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -2px;
+            width: 100%;
+            height: 2px;
+            background-color: var(--primary-color);
+        }
+
+        .tab-btn:hover:not(.active) {
+            color: var(--text-primary);
+        }
+
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* 经历卡片 */
+        .experience-card {
+            background-color: var(--bg-card);
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+
+        .experience-card:hover {
+            box-shadow: var(--shadow-lg);
+        }
+
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .exp-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .exp-company {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        .exp-period {
+            background-color: var(--bg-secondary);
+            padding: 6px 12px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+        }
+
+        .exp-details {
+            list-style-type: none;
+        }
+
+        .exp-details li {
+            margin-bottom: 1rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .exp-details li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+        }
+
+        /* 技能矩阵 */
+        .skills-matrix {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .skill-category h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .skill-items {
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+        }
+
+        .skill-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .skill-name {
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .skill-bar {
+            width: 60%;
+            height: 10px;
+            background-color: var(--bg-secondary);
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .skill-level {
+            height: 100%;
+            border-radius: 5px;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+        }
+
+        /* 证书部分 */
+        .certificates {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .certificate-card {
+            background-color: var(--bg-card);
+            border-radius: var(--radius-md);
+            padding: 1.5rem;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+
+        .certificate-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .cert-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+
+        .cert-issuer {
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .cert-date {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        /* 作品集 */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .portfolio-item {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+        }
+
+        .portfolio-item:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .portfolio-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+            background-color: var(--bg-secondary);
+        }
+
+        .portfolio-content {
+            padding: 1.5rem;
+        }
+
+        .portfolio-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+
+        .portfolio-desc {
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+        }
+
+        /* 联系信息 */
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: var(--bg-secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            color: var(--primary-color);
+        }
+
+        .contact-text h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.3rem;
+            color: var(--text-primary);
+        }
+
+        .contact-text p {
+            color: var(--text-secondary);
+        }
+
+        /* 页脚 */
+        footer {
+            background-color: var(--bg-secondary);
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .copyright {
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: var(--bg-card);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-primary);
+            transition: var(--transition);
+        }
+
+        .social-link:hover {
+            background-color: var(--primary-color);
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: var(--primary-color);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            cursor: pointer;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            opacity: 0;
+            visibility: hidden;
+            z-index: 999;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-5px);
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 992px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 3rem;
+            }
+
+            .hero-content p {
+                max-width: 100%;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .mobile-menu {
+                position: fixed;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background-color: var(--bg-primary);
+                box-shadow: var(--shadow-md);
+                padding: 1.5rem;
+                flex-direction: column;
+                gap: 1rem;
+                display: none;
+                z-index: 999;
+            }
+
+            .mobile-menu.active {
+                display: flex;
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            section {
+                padding: 60px 0;
+            }
+
+            .exp-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+
+            .highlight-cards {
+                grid-template-columns: 1fr;
+            }
+
+            .tabs-header {
+                flex-direction: column;
+            }
+
+            .tab-btn {
+                text-align: left;
+                padding: 0.8rem 1rem;
+                border-bottom: 1px solid var(--border-color);
+            }
+
+            .tab-btn.active::after {
+                display: none;
+            }
+        }
+
+        /* 打印样式 */
+        @media print {
+            header, .back-to-top, .hero-buttons, .theme-toggle, .print-btn, footer {
+                display: none !important;
+            }
+
+            body {
+                background-color: white !important;
+                color: black !important;
+                font-size: 12pt !important;
+            }
+
+            .container {
+                max-width: 100% !important;
+                padding: 0 !important;
+            }
+
+            section {
+                padding: 20pt 0 !important;
+                break-inside: avoid;
+            }
+
+            .hero {
+                padding-top: 0 !important;
+            }
+
+            .highlight-card, .experience-card, .certificate-card, .portfolio-item {
+                box-shadow: none !important;
+                border: 1px solid #ddd !important;
+                break-inside: avoid;
+            }
+
+            a {
+                color: black !important;
+                text-decoration: underline;
+            }
+
+            .profile-image {
+                max-width: 200px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">储紫涵</a>
+            
+            <nav class="nav-links">
+                <a href="#home" class="nav-link">首页</a>
+                <a href="#highlights" class="nav-link">亮点成果</a>
+                <a href="#experience" class="nav-link">经历</a>
+                <a href="#skills" class="nav-link">技能</a>
+                <a href="#education" class="nav-link">教育</a>
+                <a href="#portfolio" class="nav-link">作品</a>
+                <a href="#contact" class="nav-link">联系</a>
+            </nav>
+            
+            <div class="header-controls">
+                <button class="theme-toggle" id="themeToggle">🌙</button>
+                <button class="print-btn" id="printBtn" title="打印简历">🖨️</button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            </div>
+        </div>
+        
+        <!-- 移动端菜单 -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#home" class="nav-link">首页</a>
+            <a href="#highlights" class="nav-link">亮点成果</a>
+            <a href="#experience" class="nav-link">经历</a>
+            <a href="#skills" class="nav-link">技能</a>
+            <a href="#education" class="nav-link">教育</a>
+            <a href="#portfolio" class="nav-link">作品</a>
+            <a href="#contact" class="nav-link">联系</a>
+        </div>
+    </header>
+
+    <!-- Hero区域 -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>储紫涵</h1>
+                <div class="subtitle">风险管理与数据分析方向</div>
+                <p>一位对金融风险与科技交叉领域充满热情的本科在读生。兼具信用风险管理的专业视角与人工智能工具的实践技能，擅长通过数据分析与流程优化解决实际问题。</p>
+                
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">联系我</a>
+                    <a href="#portfolio" class="btn btn-outline">查看作品</a>
+                </div>
+                
+                <div class="skills-badges">
+                    <span class="skill-badge">风险管理</span>
+                    <span class="skill-badge">数据分析</span>
+                    <span class="skill-badge">Python</span>
+                    <span class="skill-badge">人工智能</span>
+                    <span class="skill-badge">项目管理</span>
+                    <span class="skill-badge">金融科技</span>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZmRmNWY3Ii8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0iIzg4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPueZvuWQiembqOWktDwvdGV4dD48L3N2Zz4=" alt="储紫涵照片" class="profile-image" id="profileImage">
+            </div>
+        </div>
+    </section>
+
+    <!-- 亮点成果 -->
+    <section class="highlights" id="highlights">
+        <div class="container">
+            <h2 class="section-title">亮点成果</h2>
+            <div class="highlight-cards">
+                <div class="highlight-card">
+                    <div class="highlight-icon">📈</div>
+                    <div class="highlight-number">30%</div>
+                    <div class="highlight-text">通过设计并推行"科协活动一站式管理平台"，将活动组织平均耗时降低30%</div>
+                </div>
+                
+                <div class="highlight-card">
+                    <div class="highlight-icon">👥</div>
+                    <div class="highlight-number">150%</div>
+                    <div class="highlight-text">学期内活动报名人数累计增长150%，后台数据管理效率提升50%</div>
+                </div>
+                
+                <div class="highlight-card">
+                    <div class="highlight-icon">🏆</div>
+                    <div class="highlight-number">500+</div>
+                    <div class="highlight-text">策划执行的"智慧金融风险挑战赛"吸引全校超过500名学生报名</div>
+                </div>
+                
+                <div class="highlight-card">
+                    <div class="highlight-icon">🎯</div>
+                    <div class="highlight-number">94%</div>
+                    <div class="highlight-text">决赛参赛者满意度达94%，获评当年度"校级精品学生活动"</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 经历 -->
+    <section id="experience">
+        <div class="container">
+            <h2 class="section-title">工作与实习经历</h2>
+            
+            <div class="tabs-container">
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-tab="campus">校园经历</button>
+                    <button class="tab-btn" data-tab="internship">实习经历</button>
+                    <button class="tab-btn" data-tab="projects">项目经历</button>
+                </div>
+                
+                <div class="tab-content active" id="campus-tab">
+                    <div class="experience-card">
+                        <div class="exp-header">
+                            <div>
+                                <h3 class="exp-title">技术部核心成员</h3>
+                                <div class="exp-company">河南财政金融学院学生科学技术协会</div>
+                            </div>
+                            <div class="exp-period">2022年10月 - 至今</div>
+                        </div>
+                        
+                        <ul class="exp-details">
+                            <li>主导设计并推行"科协活动一站式管理平台"原型，整合活动发布、在线报名、签到及反馈收集全流程</li>
+                            <li>策划并执行"智慧金融风险挑战赛"，独立负责竞赛规则设计、风险案例题库建设（编制80+道情景题）及线上平台测试</li>
+                            <li>牵头组织3场"AI+金融"主题技术分享会，负责内容策划、嘉宾联络及现场协调，并主讲"Python数据抓取入门"课程</li>
+                            <li>活动累计覆盖人数超300人，部门技术影响力显著提升，后续咨询与合作请求增加约40%</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="internship-tab">
+                    <div class="experience-card">
+                        <div class="exp-header">
+                            <div>
+                                <h3 class="exp-title">实习经历</h3>
+                                <div class="exp-company">【待补】</div>
+                            </div>
+                            <div class="exp-period">【待补】</div>
+                        </div>
+                        
+                        <ul class="exp-details">
+                            <li>【待补实习经历详情】</li>
+                            <li>【待补实习经历详情】</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="projects-tab">
+                    <div class="experience-card">
+                        <div class="exp-header">
+                            <div>
+                                <h3 class="exp-title">项目经历</h3>
+                                <div class="exp-company">课程项目/个人项目</div>
+                            </div>
+                            <div class="exp-period">2022年 - 至今</div>
+                        </div>
+                        
+                        <ul class="exp-details">
+                            <li>【待补项目经历详情】</li>
+                            <li>【可考虑补充课程大作业、模拟风控项目、或个人利用达摩院所学完成的小型数据分析/智能工具开发项目】</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能 -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">专业技能</h2>
+            
+            <div class="skills-matrix">
+                <div class="skill-category">
+                    <h3>🔬 风险与法律分析</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">信用评级模型</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">违约概率测算</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">企业合规流程</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">法律文书框架</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>💻 数据分析与工具</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Excel数据分析</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python (Pandas, NumPy)</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">数据可视化</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">数据清洗</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 88%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>🤖 人工智能应用</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">机器学习流程</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">模型调参基础</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">AI工具应用</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">风险场景分析</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>👥 项目管理与协作</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">项目生命周期管理</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">团队协作工具</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">沟通表达</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">英语CET-4</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 教育与证书 -->
+    <section id="education">
+        <div class="container">
+            <h2 class="section-title">教育与证书</h2>
+            
+            <div class="experience-card">
+                <div class="exp-header">
+                    <div>
+                        <h3 class="exp-title">河南财政金融学院</h3>
+                        <div class="exp-company">信用风险管理与法律防控 | 工学学士</div>
+                    </div>
+                    <div class="exp-period">2021年9月 - 2025年6月（预计）</div>
+                </div>
+                
+                <ul class="exp-details">
+                    <li><strong>主修课程：</strong>金融风险管理、法律实务、征信理论与实务、数据统计与分析、合同法、人工智能基础，核心课程平均成绩85+</li>
+                    <li><strong>学术实践：</strong>参与学院"数字金融风险防控"课题研究，负责文献梳理与案例数据整理</li>
+                </ul>
+            </div>
+            
+            <h3 style="margin-top: 3rem; margin-bottom: 1.5rem; font-size: 1.5rem;">证书与获奖</h3>
+            
+            <div class="certificates">
+                <div class="certificate-card">
+                    <div class="cert-title">阿里达摩院人工智能高级训练师认证</div>
+                    <div class="cert-issuer">阿里巴巴达摩院</div>
+                    <div class="cert-date">2024年6月</div>
+                    <p style="margin-top: 0.8rem; color: var(--text-secondary); font-size: 0.95rem;">完成涵盖计算机视觉、自然语言处理等方向的进阶项目实训，综合评分位列同期前15%</p>
+                </div>
+                
+                <div class="certificate-card">
+                    <div class="cert-title">阿里达摩院人工智能初级训练师认证</div>
+                    <div class="cert-issuer">阿里巴巴达摩院</div>
+                    <div class="cert-date">2023年12月</div>
+                    <p style="margin-top: 0.8rem; color: var(--text-secondary); font-size: 0.95rem;">系统掌握Python编程及机器学习基础，独立完成鸢尾花分类项目，模型准确率优化至89%</p>
+                </div>
+                
+                <div class="certificate-card">
+                    <div class="cert-title">优秀学生干部</div>
+                    <div class="cert-issuer">河南财政金融学院</div>
+                    <div class="cert-date">2023年11月</div>
+                    <p style="margin-top: 0.8rem; color: var(--text-secondary); font-size: 0.95rem;">表彰在社团工作中的创新领导与突出贡献</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品集 -->
+    <section id="portfolio">
+        <div class="container">
+            <h2 class="section-title">作品与项目</h2>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAwIiBoZWlnaHQ9IjQwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZWVmMmZmIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0iIzg4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPuWvueW6lOiBjOS4jeWKoOWFpeaIkOWKnzwvdGV4dD48L3N2Zz4=" alt="抖音主页" class="portfolio-img" id="accountImage">
+                    <div class="portfolio-content">
+                        <h3 class="portfolio-title">抖音内容创作</h3>
+                        <p class="portfolio-desc">展示个人在金融科技领域的见解与分享，内容涵盖风险管理知识、数据分析技巧和AI应用案例。</p>
+                        <a href="#" class="btn btn-outline" style="padding: 8px 16px; font-size: 0.9rem;">查看详情</a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAwIiBoZWlnaHQ9IjQwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZmNmNWVlIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0iIzg4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPuiBjOS4jeWKoOWFpeaIkOWKn+W8gOWPkeW4iDwvdGV4dD48L3N2Zz4=" alt="作品集项目" class="portfolio-img" id="workImage">
+                    <div class="portfolio-content">
+                        <h3 class="portfolio-title">作品集项目</h3>
+                        <p class="portfolio-desc">展示数据分析、风险模型构建或AI应用开发等相关项目成果，体现技术能力与实践经验。</p>
+                        <a href="#" class="btn btn-outline" style="padding: 8px 16px; font-size: 0.9rem;">查看详情</a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAwIiBoZWlnaHQ9IjQwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZjBmN2ZmIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0iIzg4OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPueZvuWQiembqOWktOeUqOaIt+WPr+S7pTwvdGV4dD48L3N2Zz4=" alt="个人照片" class="portfolio-img">
+                    <div class="portfolio-content">
+                        <h3 class="portfolio-title">个人形象展示</h3>
+                        <p class="portfolio-desc">专业形象照与个人简介，体现职业素养与个人品牌，适用于简历、社交媒体等多种场合。</p>
+                        <a href="#" class="btn btn-outline" style="padding: 8px 16px; font-size: 0.9rem;">查看详情</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系信息 -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">联系我</h2>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <div class="contact-text">
+                        <h4>电话</h4>
+                        <p>15539361124</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <div class="contact-text">
+                        <h4>邮箱</h4>
+                        <p><a href="#" id="email-text">点击显示邮箱</a></p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-text">
+                        <h4>地址</h4>
+                        <p>河南省郑州市</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <div class="contact-icon">🎯</div>
+                    <div class="contact-text">
+                        <h4>意向岗位</h4>
+                        <p>风险管理、数据分析、金融科技相关岗位</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 4rem;">
+                <a href="mailto:fangaizieonq@qq.com" class="btn btn-primary" style="padding: 15px 40px; font-size: 1.1rem;">发送邮件</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#" class="social-link" title="抖音">🎵</a>
+                <a href="#" class="social-link" title="GitHub">💻</a>
+                <a href="#" class="social-link" title="领英">💼</a>
+                <a href="#" class="social-link" title="微信">💬</a>
+            </div>
+            
+            <div class="copyright">© 2024 储紫涵. 保留所有权利.</div>
+            <div class="copyright" style="font-size: 0.9rem;">最后更新: 2024年6月</div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <div class="back-to-top" id="backToTop">↑</div>
+
+    <script>
+        // 简历数据对象
+        const resume = {
+            name: "储紫涵",
+            title: "风险管理与数据分析方向",
+            contact: {
+                phone: "15539361124",
+                email: "fangaizieonq@qq.com",
+                location: "河南省郑州市",
+                targetPosition: "风险管理、数据分析、金融科技相关岗位"
+            },
+            education: {
+                school: "河南财政金融学院",
+                major: "信用风险管理与法律防控",
+                degree: "工学学士",
+                period: "2021年9月 - 2025年6月（预计）",
+                courses: "金融风险管理、法律实务、征信理论与实务、数据统计与分析、合同法、人工智能基础",
+                gpa: "85+",
+                academicPractice: "参与学院'数字金融风险防控'课题研究，负责文献梳理与案例数据整理"
+            },
+            experience: [
+                {
+                    title: "技术部核心成员",
+                    company: "河南财政金融学院学生科学技术协会",
+                    period: "2022年10月 - 至今",
+                    location: "郑州",
+                    details: [
+                        "主导设计并推行'科协活动一站式管理平台'原型，整合活动发布、在线报名、签到及反馈收集全流程",
+                        "策划并执行'智慧金融风险挑战赛'，独立负责竞赛规则设计、风险案例题库建设（编制80+道情景题）及线上平台测试",
+                        "牵头组织3场'AI+金融'主题技术分享会，负责内容策划、嘉宾联络及现场协调，并主讲'Python数据抓取入门'课程",
+                        "活动累计覆盖人数超300人，部门技术影响力显著提升，后续咨询与合作请求增加约40%"
+                    ]
+                }
+            ],
+            skills: {
+                riskAnalysis: ["信用评级模型", "违约概率测算", "企业合规流程", "法律文书框架"],
+                dataAnalysis: ["Excel数据分析", "Python (Pandas, NumPy)", "数据可视化", "数据清洗"],
+                aiApplication: ["机器学习流程", "模型调参基础", "AI工具应用", "风险场景分析"],
+                projectManagement: ["项目生命周期管理", "团队协作工具", "沟通表达", "英语CET-4"]
+            },
+            certificates: [
+                {
+                    title: "阿里达摩院人工智能高级训练师认证",
+                    issuer: "阿里巴巴达摩院",
+                    date: "2024年6月",
+                    description: "完成涵盖计算机视觉、自然语言处理等方向的进阶项目实训，综合评分位列同期前15%"
+                },
+                {
+                    title: "阿里达摩院人工智能初级训练师认证",
+                    issuer: "阿里巴巴达摩院",
+                    date: "2023年12月",
+                    description: "系统掌握Python编程及机器学习基础，独立完成鸢尾花分类项目，模型准确率优化至89%"
+                },
+                {
+                    title: "优秀学生干部",
+                    issuer: "河南财政金融学院",
+                    date: "2023年11月",
+                    description: "表彰在社团工作中的创新领导与突出贡献"
+                }
+            ],
+            highlights: [
+                { value: "30%", text: "通过设计并推行'科协活动一站式管理平台'，将活动组织平均耗时降低30%" },
+                { value: "150%", text: "学期内活动报名人数累计增长150%，后台数据管理效率提升50%" },
+                { value: "500+", text: "策划执行的'智慧金融风险挑战赛'吸引全校超过500名学生报名" },
+                { value: "94%", text: "决赛参赛者满意度达94%，获评当年度'校级精品学生活动'" }
+            ]
+        };
+
+        // DOM元素
+        const themeToggle = document.getElementById('themeToggle');
+        const printBtn = document.getElementById('printBtn');
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const backToTop = document.getElementById('backToTop');
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const tabContents = document.querySelectorAll('.tab-content');
+        const navLinks = document.querySelectorAll('.nav-link');
+        const emailElement = document.getElementById('email-text');
+        
+        // 主题切换
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            const isDark = document.body.classList.contains('dark-mode');
+            themeToggle.textContent = isDark ? '☀️' : '🌙';
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+        });
+        
+        // 初始化主题
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.body.classList.add('dark-mode');
+            themeToggle.textContent = '☀️';
+        }
+        
+        // 打印功能
+        printBtn.addEventListener('click', () => {
+            window.print();
+        });
+        
+        // 移动端菜单切换
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            mobileMenuBtn.textContent = mobileMenu.classList.contains('active') ? '✕' : '☰';
+        });
+        
+        // 关闭移动端菜单当点击链接时
+        document.querySelectorAll('.mobile-menu .nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                mobileMenuBtn.textContent = '☰';
+            });
+        });
+        
+        // 标签页切换
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const tabId = btn.getAttribute('data-tab');
+                
+                // 更新活动标签
+                tabBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                // 显示对应内容
+                tabContents.forEach(content => {
+                    content.classList.remove('active');
+                    if (content.id === `${tabId}-tab`) {
+                        content.classList.add('active');
+                    }
+                });
+            });
+        });
+        
+        // 平滑滚动
+        navLinks.forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // 返回顶部按钮
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+        
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // 防止邮箱被爬取（已在head中实现）
+        // 模拟图片加载（在实际使用中，应替换为真实的图片URL）
+        document.addEventListener('DOMContentLoaded', function() {
+            // 模拟图片延迟加载效果
+            setTimeout(() => {
+                const profileImg = document.getElementById('profileImage');
+                const accountImg = document.getElementById('accountImage');
+                const workImg = document.getElementById('workImage');
+                
+                // 在实际使用中，这里应该替换为真实的图片URL
+                // profileImg.src = "photo.jpg";
+                // accountImg.src = "account1.jpg";
+                // workImg.src = "work_1.jpg";
+                
+                // 添加加载动画
+                [profileImg, accountImg, workImg].forEach(img => {
+                    img.style.transition = 'opacity 0.5s';
+                    img.style.opacity = '0.8';
+                    setTimeout(() => {
+                        img.style.opacity = '1';
+                    }, 300);
+                });
+            }, 500);
+            
+            // 键盘导航支持标签页
+            document.addEventListener('keydown', (e) => {
+                if (e.target.tagName === 'BUTTON' && e.target.classList.contains('tab-btn')) {
+                    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+                        const tabs = Array.from(tabBtns);
+                        const currentIndex = tabs.indexOf(e.target);
+                        let nextIndex;
+                        
+                        if (e.key === 'ArrowRight') {
+                            nextIndex = (currentIndex + 1) % tabs.length;
+                        } else {
+                            nextIndex = (currentIndex - 1 + tabs.length) % tabs.length;
+                        }
+                        
+                        tabs[nextIndex].click();
+                        tabs[nextIndex].focus();
+                    }
+                }
+            });
+        });
+        
+        // 添加一些交互效果
+        document.querySelectorAll('.experience-card, .highlight-card, .portfolio-item').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+        
+        // 防爬邮箱显示
+        if (emailElement) {
+            const emailParts = ['fangaizieonq', '@', 'qq.com'];
+            emailElement.textContent = emailParts.join('');
+            emailElement.href = 'mailto:' + emailParts.join('');
+        }
+    </script>
+</body>
+</html>
